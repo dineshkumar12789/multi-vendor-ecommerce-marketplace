@@ -1,0 +1,26 @@
+# Java
+target/
+*.class
+
+# Spring Boot
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
